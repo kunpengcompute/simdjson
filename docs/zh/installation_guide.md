@@ -282,7 +282,7 @@ target_link_libraries(your_target PRIVATE simdjson)
 
    ```output
    Library: simdjson, Version: 1.0.0
-   Active implementation: arm64
+   Implementation: arm64
    ```
 
 4. 验证SVE2优化。

@@ -166,8 +166,6 @@ simdjson/
 
 ## 致谢
 
-SimdJSON补丁仓由华为公司主导贡献。
-
 感谢来自社区的每一个PR，欢迎贡献SimdJSON！
 
 ## 修订记录
