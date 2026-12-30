@@ -280,9 +280,9 @@ target_link_libraries(your_target PRIVATE simdjson)
 
    预期输出如下信息：
 
-   ```text
+   ```output
    Library: simdjson, Version: 1.0.0
-   Active implementation: arm64
+   Implementation: arm64
    ```
 
 4. 验证SVE2优化。
@@ -295,7 +295,13 @@ target_link_libraries(your_target PRIVATE simdjson)
 
    预期输出如下信息（包含SVE2 match指令）：
 
-   ```text
+   ```output
      413e9c: 45268c00  match p0.b, p3/z, z0.b, z6.b
      413ebc: 45278c01  match p1.b, p3/z, z0.b, z7.b
    ```
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |

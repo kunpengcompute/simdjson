@@ -1,5 +1,7 @@
 # 快速入门
 
+本文档介绍SimdJSON的两种JSON访问模式、运行时实现选择与使用示例，适用于需要快速上手SimdJSON的开发者。
+
 ## SimdJSON基础概念
 
 SimdJSON提供两种主要的JSON访问模式。
@@ -99,10 +101,16 @@ int main() {
 
    运行结果如下。
 
-   ```text
+   ```output
    === DOM Mode ===
    simdjson v1.0.0
    Authors: Daniel Lemire Geoff Langdale 
    Optimizations: SIMD AVX NEON 
    Downloads: 1000000
    ```
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |

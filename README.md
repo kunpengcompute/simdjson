@@ -1,8 +1,10 @@
 # SimdJSON补丁仓介绍
 
+本文档介绍SimdJSON补丁仓，基于华为鲲鹏处理器利用SVE/SVE2向量化指令集对SimdJSON的序列化、反序列化函数进行性能优化，适用于在鲲鹏950处理器上使用SimdJSON的开发者。
+
 ## 最新消息
 
-- [2026.06.30]：基于master分支`c2f25ab`发布补丁仓v1.0.0版本。序列化引入查表法优化，反序列化Stage1引入ARM64 SVE/SVE2指令集加速字符串扫描与字符分类。
+- [2026-06-30]：基于master分支`c2f25ab`发布补丁仓v1.0.0版本。序列化引入查表法优化，反序列化Stage1引入ARM64 SVE/SVE2指令集加速字符串扫描与字符分类。
 
 ## 项目简介
 
@@ -130,10 +132,10 @@ simdjson/
 
 |资源名称|资源简介|
 |--|--|
-|[版本说明书](docs/zh/release_notes.md)|提供基于鲲鹏优化的SimdJSON发布版本的基础信息和特性更新说明。|
-|[快速入门](docs/zh/quick_start.md)|提供基于鲲鹏优化的SimdJSON快速上手示例与编译运行说明。|
-|[API参考](docs/zh/api_reference.md)|提供SimdJSON核心接口说明与使用方法。|
-|[安装指南](docs/zh/installation_guide.md)|提供基于鲲鹏优化代码SimdJSON的环境配置与编译安装的详细指导。|
+|《[版本说明书](docs/zh/release_notes.md)》|提供基于鲲鹏优化的SimdJSON发布版本的基础信息和特性更新说明。|
+|《[快速入门](docs/zh/quick_start.md)》|提供基于鲲鹏优化的SimdJSON快速上手示例与编译运行说明。|
+|《[API参考](docs/zh/api_reference.md)》|提供SimdJSON核心接口说明与使用方法。|
+|《[安装指南](docs/zh/installation_guide.md)》|提供基于鲲鹏优化代码SimdJSON的环境配置与编译安装的详细指导。|
 
 ## 免责声明
 
@@ -164,6 +166,10 @@ simdjson/
 
 ## 致谢
 
-SimdJSON补丁仓由华为公司主导贡献。
-
 感谢来自社区的每一个PR，欢迎贡献SimdJSON！
+
+## 修订记录
+ 
+| 文档版本 | 发布日期 | 修改说明 |
+| :--- | :--- | :--- |
+| 01 | 2026-06-30 | 第一次正式发布。 |
