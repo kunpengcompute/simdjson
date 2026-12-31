@@ -1,6 +1,6 @@
 # 快速入门
 
-本文档介绍SimdJSON的两种JSON访问模式、运行时实现选择与使用示例，适用于需要快速上手SimdJSON的开发者。
+本文档面向已完成SimdJSON安装、需要快速上手的开发者，主要介绍SimdJSON的两种JSON访问模式、运行时实现选择与使用示例。执行本文档操作前确保已安装基于鲲鹏优化的SimdJSON，详细安装步骤请参见《[安装指南](./installation_guide.md)》。
 
 ## SimdJSON基础概念
 
