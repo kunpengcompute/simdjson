@@ -133,9 +133,9 @@ simdjson/
 |资源名称|资源简介|
 |--|--|
 |《[版本说明书](docs/zh/release_notes.md)》|提供基于鲲鹏优化的SimdJSON发布版本的基础信息和特性更新说明。|
+|《[安装指南](docs/zh/installation_guide.md)》|提供基于鲲鹏优化代码SimdJSON的环境配置与编译安装的详细指导。|
 |《[快速入门](docs/zh/quick_start.md)》|提供基于鲲鹏优化的SimdJSON快速上手示例与编译运行说明。|
 |《[API参考](docs/zh/api_reference.md)》|提供SimdJSON核心接口说明与使用方法。|
-|《[安装指南](docs/zh/installation_guide.md)》|提供基于鲲鹏优化代码SimdJSON的环境配置与编译安装的详细指导。|
 
 ## 免责声明
 
@@ -162,7 +162,7 @@ simdjson/
 
 ## 贡献声明
 
-欢迎大家为社区做贡献，如果使用过程中有任何问题/建议，或者需要反馈特性需求和bug报告，可以提交[Issues](https://gitcode.com/boostkit/community/blob/master/docs/contributor/issue-submit.md)联系我们，具体贡献方法可参考[这里](https://gitcode.com/boostkit/community/blob/master/docs/contributor/contributing.md)。同时也欢迎大家在[讨论专区](https://gitcode.com/boostkit/community/discussions)展开讨论交流。感谢您的支持。
+欢迎大家为社区做贡献，如果使用过程中有任何问题/建议，或者需要反馈特性需求和bug报告，可以提交[Issues](https://gitcode.com/boostkit/community/blob/master/docs/contributor/issue-submit.md)联系我们，具体贡献方法可参考[贡献指南](https://gitcode.com/boostkit/community/blob/master/docs/contributor/contributing.md)。同时也欢迎大家在[讨论专区](https://gitcode.com/boostkit/community/discussions)展开讨论交流。感谢您的支持。
 
 ## 致谢
 
